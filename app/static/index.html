@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hoardarr</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💀</text></svg>">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <a class="brand" href="#/subscriptions"><span class="skull">💀</span> Hoardarr</a>
+    <nav>
+      <a href="#/subscriptions" data-nav="subscriptions">Subscriptions</a>
+      <a href="#/activity" data-nav="activity">Activity <span id="queue-badge" class="badge hidden"></span></a>
+      <a href="#/history" data-nav="history">History</a>
+      <a href="#/profiles" data-nav="profiles">Quality profiles</a>
+      <a href="#/settings" data-nav="settings">Settings</a>
+    </nav>
+    <div class="sidebar-foot" id="sidebar-foot"></div>
+  </aside>
+  <main>
+    <header id="topbar">
+      <button class="menu-btn" id="menu-btn" aria-label="Menu">☰</button>
+      <div id="toolbar"></div>
+    </header>
+    <section id="view"></section>
+  </main>
+  <div id="modal-root"></div>
+  <div id="toasts"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

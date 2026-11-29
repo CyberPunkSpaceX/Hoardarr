@@ -1,0 +1,17 @@
+services:
+  hoardarr:
+    build: .
+    # image: ghcr.io/<you>/hoardarr:latest   # once you publish an image
+    container_name: hoardarr
+    restart: unless-stopped
+    ports:
+      - "8686:8686"
+    environment:
+      - PUID=1000            # match the owner of your media folder
+      - PGID=1000
+      - TZ=Europe/Berlin
+      - YTDLP_AUTO_UPDATE=true
+      # - HOARDARR_PASSWORD=change-me   # enables basic auth (user: admin)
+    volumes:
+      - ./config:/config     # database, temp downloads, cookies.txt
+      - /path/to/media/youtube:/media   # point Plex/Jellyfin at this as a TV library

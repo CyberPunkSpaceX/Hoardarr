@@ -1,0 +1,6 @@
+.git
+config
+media
+tests
+__pycache__
+.pytest_cache
